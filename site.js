@@ -24,10 +24,9 @@ document.fonts?.ready.then(mark);
 
 /* The name: letters near the pointer gain weight, easing back when it leaves. */
 if (matchMedia("(hover: hover)").matches && !calm.matches) {
-  const text = name.textContent;
-  name.setAttribute("aria-label", text);
-  name.innerHTML = `<span aria-hidden="true">${[...text].map(c => c === " " ? " " : `<span>${c}</span>`).join("")}</span>`;
-  const letters = $$("span span", name).map(el => ({ el, w: 600, to: 600 }));
+  name.setAttribute("aria-label", name.textContent);
+  name.innerHTML = `<span aria-hidden="true">${$$("i", name).map(w => `<i>${[...w.textContent].map(c => `<span>${c}</span>`).join("")}</i>`).join(" ")}</span>`;
+  const letters = $$("span span", name).map(el => ({ el, w: 420, to: 420 }));
   let running = false;
   const tick = () => {
     let moving = false;
@@ -41,15 +40,15 @@ if (matchMedia("(hover: hover)").matches && !calm.matches) {
   };
   const go = () => { if (!running) { running = true; requestAnimationFrame(tick); } };
   name.addEventListener("pointermove", e => {
-    const reach = name.offsetWidth / 4;
+    const reach = name.offsetWidth / 2.2;
     for (const l of letters) {
       const r = l.el.getBoundingClientRect();
-      const near = Math.max(0, 1 - Math.abs(e.clientX - r.left - r.width / 2) / reach);
-      l.to = 600 + 300 * near * near - 200 * (1 - near);
+      const near = Math.max(0, 1 - Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2) / reach);
+      l.to = 420 + 380 * near * near;
     }
     go();
   });
-  name.addEventListener("pointerleave", () => { letters.forEach(l => l.to = 600); go(); });
+  name.addEventListener("pointerleave", () => { letters.forEach(l => l.to = 420); go(); });
 }
 
 /* Experience chart: months are counted from January 2024. */

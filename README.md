@@ -8,7 +8,7 @@ Source for **[www.zoefriedman.com](https://www.zoefriedman.com)**, served by Git
 | `index.html` | The whole site (one page): hero, About, Experience, Athletics, Contact. |
 | `styles.css` | All styling. Colors are set at the top in `:root`. |
 | `site.js` | Interactions: timeline chart, filters, photo viewer, name effect, copy email. |
-| `fonts/` | Archivo, self-hosted (open license). |
+| `fonts/` | Geist, self-hosted (open license). |
 | `images/web/` | Resized, web-ready photos used by the site (keep new photos under ~300 KB). |
 | `images/web/og-image.jpg` | The preview card shown when the link is shared (LinkedIn, iMessage, etc.). |
 | `projects.html` | Games, kept off the main nav and hidden from Google (`noindex`). |
