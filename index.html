@@ -33,8 +33,7 @@
   <link rel="apple-touch-icon" href="images/web/apple-touch-icon.png" />
 
   <link rel="preload" as="font" href="fonts/geist.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=20261229b" />
-  <script src="site.js?v=20261229b" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261229c" />
 
   <!-- Structured data: tells Google who this site is about -->
   <script type="application/ld+json">
@@ -92,32 +91,28 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="top" id="top">
+  <header class="top">
     <div class="wrap">
-      <a class="mark" href="#top">Zoe Friedman</a>
+      <a class="mark" href="/">Zoe Friedman</a>
       <nav aria-label="Primary">
-        <a href="#about">About</a>
         <a href="#experience">Experience</a>
-        <a href="#athletics">Softball</a>
+        <a href="#athletics">Athletics</a>
         <a href="#contact">Contact</a>
-        <span class="ink" aria-hidden="true"></span>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="name">
-      <h1 id="name"><i>Zoe</i> <i>Friedman</i></h1>
-      <div class="intro">
-        <div>
-          <p class="lede">Economics and English student at Haverford College and varsity athlete, building a career in finance.</p>
-          <p class="actions">
-            <a class="btn" href="#contact">Get in touch</a>
-            <a class="btn quiet" href="https://www.linkedin.com/in/zoefriedman29/" target="_blank" rel="noopener me">LinkedIn</a>
-            <!-- To add a resume: upload "Zoe-Friedman-Resume.pdf" to the repo, then uncomment:
-            <a class="btn quiet" href="Zoe-Friedman-Resume.pdf">Resume (PDF)</a> -->
-          </p>
-        </div>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <h1 id="name">Zoe Friedman</h1>
+        <p class="lede">Economics and English student at Haverford College, building a career in finance.</p>
+        <p class="actions">
+          <a class="btn" href="mailto:zfriedman@haverford.edu">Email</a>
+          <a class="btn quiet" href="https://www.linkedin.com/in/zoefriedman29/" target="_blank" rel="noopener me">LinkedIn</a>
+          <!-- To add a resume: upload "Zoe-Friedman-Resume.pdf" to the repo, then uncomment:
+          <a class="btn quiet" href="Zoe-Friedman-Resume.pdf">Resume</a> -->
+        </p>
       </div>
       <picture class="portrait">
         <source srcset="images/web/zoe-friedman-headshot.webp" type="image/webp" />
@@ -125,90 +120,129 @@
       </picture>
     </section>
 
-    <section class="wrap about" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">Analytical, competitive, and team-first</h2>
+    <section class="block" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
       <div class="prose">
-        <p>Zoe Friedman is an Economics and English double major at Haverford College, Class of 2029, building a career in finance. She has interned with the ABF team at TCW in New York, completed AESOP Academy &amp; Advisory’s Applied Professional Skills Accelerator as an analyst participant, and is a BICEP Fellow at Haverford.</p>
-        <p>She plays outfield for Haverford’s varsity softball team and was named an NFCA All-America Scholar Athlete in 2026. As the founder and president of Haverford’s Strong Girls United chapter, she works to help girls build confidence, resilience, and self-trust through mentorship and sports.</p>
+        <p>Zoe Friedman is an Economics and English double major at Haverford College, Class of 2029. She has interned with the ABF team at TCW in New York, completed AESOP Academy &amp; Advisory’s Applied Professional Skills Accelerator as an analyst participant, and is a BICEP Fellow at Haverford.</p>
+        <p>She plays outfield for Haverford’s varsity softball team and was named an NFCA All-America Scholar Athlete in 2026. She is also the founder and president of Haverford’s Strong Girls United chapter, which supports girls through mentorship and sports.</p>
       </div>
     </section>
 
-    <section class="exp" id="experience" aria-labelledby="experience-title">
-      <div class="wrap">
-        <div class="exp-head">
-          <h2 id="experience-title">Experience and education</h2>
-          <div class="filters" role="group" aria-label="Filter by type">
-            <button type="button" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" data-filter="finance" aria-pressed="false">Finance</button>
-            <button type="button" data-filter="community" aria-pressed="false">Leadership and community</button>
-            <button type="button" data-filter="education" aria-pressed="false">Education</button>
-          </div>
-        </div>
-        <div class="chart">
-          <div class="scrub">
-            <p class="readout" role="status"><strong id="when">All dates</strong> <span id="count"></span></p>
-            <div class="axis">
-              <div class="years" aria-hidden="true"></div>
-              <input type="range" id="time" min="0" max="35" value="35" step="1" aria-label="Move through time" />
+    <section class="block" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div>
+        <h3>Finance</h3>
+        <ul class="list">
+          <li>
+            <p class="when">Sep 2026 – Oct 2026</p>
+            <div>
+              <h4>Analyst Participant, Applied Professional Skills Accelerator</h4>
+              <p class="org">AESOP Academy &amp; Advisory</p>
+              <p>Developed foundational Excel skills to efficiently create and populate polished reports using hotkeys, conditional formatting, cell reference locking, and SUMIFs.</p>
             </div>
-          </div>
-          <ol class="rows">
-        <li class="row" data-kind="finance" data-start="2026-09" data-end="2026-10"><details><summary><span class="who"><span class="role">Analyst Participant, Applied Professional Skills Accelerator</span><span class="org">AESOP Academy &amp; Advisory</span></span><span class="when">Sep 2026 – Oct 2026</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p>Developed foundational Excel skills to efficiently create and populate polished reports using hotkeys, conditional formatting, cell reference locking, and SUMIFs.</p></div></details></li>
-        <li class="row" data-kind="community" data-start="2026-05" data-end="2026-07"><div class="summary"><span class="who"><span class="role">Summer Intern</span><span class="org">Her Tel Aviv</span></span><span class="when">May 2026 – Jul 2026</span><span class="track" aria-hidden="true"><span class="bar"></span></span></div></li>
-        <li class="row" data-kind="community" data-start="2025-09"><details><summary><span class="who"><span class="role">Student Ambassador; Haverford Chapter Founder &amp; President</span><span class="org">Strong Girls United</span></span><span class="when">Sep 2025 – present</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p>Founded and leads Haverford’s Strong Girls United chapter. Planned and led a dedication softball game that launched the team’s partnership with SGU, bringing players together with young girls and families to promote confidence and mentorship through sports.</p><p class="where">Haverford, PA and remote</p></div></details></li>
-        <li class="row" data-kind="finance" data-start="2025-09"><details><summary><span class="who"><span class="role">Founder &amp; President</span><span class="org">Haverford Private Equity &amp; Venture Capital</span></span><span class="when">Sep 2025 – present</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p>Student organization.</p><p class="where">Haverford, PA</p></div></details></li>
-        <li class="row" data-kind="finance" data-start="2025-08"><details><summary><span class="who"><span class="role">Member</span><span class="org">Haverford Business Initiative</span></span><span class="when">Aug 2025 – present</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p class="where">Haverford, PA</p></div></details></li>
-        <li class="row" data-kind="education" data-start="2025-08"><details><summary><span class="who"><span class="role">BS, Economics &amp; English</span><span class="org">Haverford College</span></span><span class="when">2025 – 2029</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><ul><li>Varsity softball</li><li>Strong Girls United chapter founder and president</li><li>Private equity and venture capital club founder and president</li><li>BICEP Fellow</li><li>Rohr Center of Jewish Life board</li><li>Club soccer</li></ul></div></details></li>
-        <li class="row" data-kind="community" data-start="2025-06" data-end="2025-08"><details><summary><span class="who"><span class="role">Softball Division Manager</span><span class="org">West Side Sports</span></span><span class="when">Jun 2025 – Aug 2025</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p>Part-time.</p><p class="where">New York, NY</p></div></details></li>
-        <li class="row" data-kind="community" data-start="2024-09" data-end="2025-05"><details><summary><span class="who"><span class="role">Youth Advisory Council Member</span><span class="org">Ronald McDonald House New York</span></span><span class="when">Sep 2024 – May 2025</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p class="where">New York, NY</p></div></details></li>
-        <li class="row" data-kind="finance" data-start="2024-07" data-end="2024-07"><details><summary><span class="who"><span class="role">Summer Intern, ABF Team</span><span class="org">TCW</span></span><span class="when">Jul 2024</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><p>On-site internship with the asset-based finance team.</p><p class="where">New York, NY</p></div></details></li>
-        <li class="row" data-kind="education" data-start="2021-09" data-end="2025-05"><details><summary><span class="who"><span class="role">High School Diploma</span><span class="org">The Spence School</span></span><span class="when">Sep 2021 – May 2025</span><span class="track" aria-hidden="true"><span class="bar"></span></span></summary><div class="more"><ul><li>Varsity softball captain</li><li>Varsity soccer captain</li><li>JCC president</li><li>Community Service Club president</li><li>Philosophy Club president</li><li>Red Door tour guide</li></ul><p class="where">New York, NY</p></div></details></li>
-          </ol>
-          <span class="hair" aria-hidden="true"></span>
+          </li>
+          <li>
+            <p class="when">Sep 2025 – present</p>
+            <div>
+              <h4>Founder &amp; President</h4>
+              <p class="org">Haverford Private Equity &amp; Venture Capital, Haverford, PA</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Aug 2025 – present</p>
+            <div>
+              <h4>Member</h4>
+              <p class="org">Haverford Business Initiative, Haverford, PA</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Jul 2024</p>
+            <div>
+              <h4>Summer Intern, ABF Team</h4>
+              <p class="org">TCW, New York, NY</p>
+            </div>
+          </li>
+        </ul>
+        <h3>Leadership and community</h3>
+        <ul class="list">
+          <li>
+            <p class="when">May 2026 – Jul 2026</p>
+            <div>
+              <h4>Summer Intern</h4>
+              <p class="org">Her Tel Aviv</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Sep 2025 – present</p>
+            <div>
+              <h4>Student Ambassador; Haverford Chapter Founder &amp; President</h4>
+              <p class="org">Strong Girls United, Haverford, PA and remote</p>
+              <p>Founded and leads Haverford’s Strong Girls United chapter. Planned and led a dedication softball game that launched the team’s partnership with SGU, bringing players together with young girls and families to promote confidence and mentorship through sports.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Jun 2025 – Aug 2025</p>
+            <div>
+              <h4>Softball Division Manager</h4>
+              <p class="org">West Side Sports, New York, NY</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Sep 2024 – May 2025</p>
+            <div>
+              <h4>Youth Advisory Council Member</h4>
+              <p class="org">Ronald McDonald House New York, New York, NY</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div>
+        <ul class="list">
+          <li>
+            <p class="when">2025 – 2029</p>
+            <div>
+              <h3 class="role">BS, Economics &amp; English</h3>
+              <p class="org">Haverford College</p>
+              <p>Varsity softball, Strong Girls United chapter founder and president, private equity and venture capital club founder and president, BICEP Fellow, Rohr Center of Jewish Life board, club soccer</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Sep 2021 – May 2025</p>
+            <div>
+              <h3 class="role">High School Diploma</h3>
+              <p class="org">The Spence School, New York, NY</p>
+              <p>Varsity softball captain, varsity soccer captain, JCC president, Community Service Club president, Philosophy Club president, Red Door tour guide</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="athletics" aria-labelledby="athletics-title">
+      <h2 id="athletics-title">Athletics</h2>
+      <div class="prose">
+        <p>As a first-year outfielder in 2026, Zoe started 40 games for Haverford, hit .304, and led the team with 36 RBI, fourth-most in the Centennial Conference. She also tied for the conference lead with 13 sacrifice hits. At The Spence School she captained both the varsity softball and soccer teams and was a four-time AAIS Softball League All-Star.</p>
+        <p><a href="https://haverfordathletics.com/sports/softball/roster/zoe--friedman/10756" target="_blank" rel="noopener">View her Haverford Athletics profile</a></p>
+        <div class="photos">
+          <picture><source srcset="images/web/zoe2.webp" type="image/webp" /><img src="images/web/zoe2.jpg" width="1400" height="932" loading="lazy" alt="Zoe Friedman on the infield for Haverford" /></picture>
+          <picture><source srcset="images/web/zoe3.webp" type="image/webp" /><img src="images/web/zoe3.jpg" width="1400" height="932" loading="lazy" alt="Zoe Friedman running the bases for Haverford" /></picture>
         </div>
       </div>
     </section>
 
-    <section class="ath" id="athletics" aria-labelledby="athletics-title">
-      <div class="wrap">
-        <div class="ath-text">
-          <h2 id="athletics-title">Varsity softball at Haverford</h2>
-          <div class="prose">
-            <p>As a first-year outfielder in 2026, Zoe started 40 games for Haverford, hit .304, and led the team with 36 RBI, fourth-most in the Centennial Conference. She also tied for the conference lead with 13 sacrifice hits and was named an NFCA All-America Scholar Athlete, an honor that recognizes academic achievement alongside athletic performance.</p>
-            <p>At The Spence School she captained both the varsity softball and soccer teams and was a four-time AAIS Softball League All-Star.</p>
-          </div>
-        </div>
-        <div class="box-wrap">
-          <table class="box">
-            <caption>2026 season, outfield, No. 14. <a href="https://haverfordathletics.com/sports/softball/roster/zoe--friedman/10756" target="_blank" rel="noopener">Haverford Athletics profile</a></caption>
-            <thead><tr><th scope="col"><abbr title="Games started">GS</abbr></th><th scope="col"><abbr title="Batting average">AVG</abbr></th><th scope="col"><abbr title="Runs batted in">RBI</abbr></th><th scope="col"><abbr title="Sacrifice hits">SH</abbr></th><th scope="col"><abbr title="On-base plus slugging">OPS</abbr></th><th scope="col"><abbr title="Fielding percentage">FLD%</abbr></th></tr></thead>
-            <tbody><tr><td>40</td><td>.304</td><td>36</td><td>13</td><td>.806</td><td>.987</td></tr></tbody>
-          </table>
-        </div>
+    <section class="block" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="prose">
+        <p>Zoe welcomes conversations about internships and career opportunities.</p>
+        <p><a href="mailto:zfriedman@haverford.edu">zfriedman@haverford.edu</a><br /><a href="https://www.linkedin.com/in/zoefriedman29/" target="_blank" rel="noopener me">linkedin.com/in/zoefriedman29</a></p>
       </div>
-      <div class="shots wrap">
-        <a class="shot" href="images/web/zoe-softball.jpg" data-caption="Celebrating in the outfield"><picture><source srcset="images/web/zoe-softball.webp" type="image/webp" /><img src="images/web/zoe-softball.jpg" width="1400" height="646" loading="lazy" alt="Zoe Friedman celebrating with a teammate in the outfield" /></picture></a>
-        <a class="shot" href="images/web/zoe1.jpg" data-caption="Making contact at the plate"><picture><source srcset="images/web/zoe1.webp" type="image/webp" /><img src="images/web/zoe1.jpg" width="1170" height="893" loading="lazy" alt="Zoe Friedman making contact at the plate" /></picture></a>
-        <a class="shot" href="images/web/zoe2.jpg" data-caption="On the infield for Haverford"><picture><source srcset="images/web/zoe2.webp" type="image/webp" /><img src="images/web/zoe2.jpg" width="1400" height="932" loading="lazy" alt="Zoe Friedman on the infield for Haverford" /></picture></a>
-        <a class="shot" href="images/web/zoe3.jpg" data-caption="Running the bases"><picture><source srcset="images/web/zoe3.webp" type="image/webp" /><img src="images/web/zoe3.jpg" width="1400" height="932" loading="lazy" alt="Zoe Friedman running the bases" /></picture></a>
-      </div>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <h2 id="contact-title">Contact Zoe</h2>
-        <p>For internships, career opportunities, collaborations, or questions.</p>
-        <p class="mail"><a href="mailto:zfriedman@haverford.edu">zfriedman@haverford.edu</a> <button type="button" class="copy" data-copy="zfriedman@haverford.edu" hidden>Copy email</button></p>
-        <p><a href="https://www.linkedin.com/in/zoefriedman29/" target="_blank" rel="noopener me">linkedin.com/in/zoefriedman29</a></p>
-      </div>
-      <footer class="wrap"><span>© <span id="year">2026</span> Zoe Friedman</span><a href="#top">Back to top</a></footer>
     </section>
   </main>
 
-  <dialog class="viewer" aria-label="Photo viewer">
-    <img alt="" />
-    <p class="cap" aria-live="polite"></p>
-    <div class="ctl"><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-close>Close</button></div>
-  </dialog>
+  <footer class="wrap"><p>© 2026 Zoe Friedman</p></footer>
 </body>
 </html>
